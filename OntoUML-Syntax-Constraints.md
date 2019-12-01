@@ -1,5 +1,3 @@
-# OntoUML Constraints
-
 This document lists the constraints that are considered (either implemented or under development) in the verification service, as well as the related sources.
 
 ## Constraints over Endurant Types

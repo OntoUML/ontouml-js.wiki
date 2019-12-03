@@ -1,4 +1,4 @@
-Javascript library utility for manipulating OntoUML models.
+Javascript library for manipulating OntoUML models.
 
 ## Summary
 

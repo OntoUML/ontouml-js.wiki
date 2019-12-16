@@ -24,3 +24,12 @@ Quality|fhm|fhm|fhm|fhm|fhm|fhm|fhm|fhm|fhm|dfhm|fhm|fhm
 - c(h)aracterization
 - mem(b)erOf
 - (s)ubcollectionOf
+
+## 2.0
+
+↓ to →|Kind|QuantityKind|CollectiveKind|RelatorKind|ModeKind|QualityKind|SubKind|Role|Phase|Category|Mixin|RoleMixin|PhaseMixin|
+:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+Kind||||||||||||||
+Kind||||||||||||||
+Kind||||||||||||||
+Kind||||||||||||||

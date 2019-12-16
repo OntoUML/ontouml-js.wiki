@@ -30,6 +30,15 @@ Quality|fhm|fhm|fhm|fhm|fhm|fhm|fhm|fhm|fhm|dfhm|fhm|fhm
 ↓ to →|Kind|QuantityKind|CollectiveKind|RelatorKind|ModeKind|QualityKind|SubKind|Role|Phase|Category|Mixin|RoleMixin|PhaseMixin|
 :--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 Kind||||||||||||||
-Kind||||||||||||||
-Kind||||||||||||||
-Kind||||||||||||||
+QuantityKind||||||||||||||
+CollectiveKind||||||||||||||
+RelatorKind||||||||||||||
+ModeKind||||||||||||||
+QualityKind||||||||||||||
+SubKind||||||||||||||
+Role||||||||||||||
+Phase||||||||||||||
+Category||||||||||||||
+Mixin||||||||||||||
+RoleMixin||||||||||||||
+PhaseMixin||||||||||||||

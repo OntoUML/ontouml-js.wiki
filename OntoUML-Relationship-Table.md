@@ -42,3 +42,16 @@ Category||||||||||||||
 Mixin||||||||||||||
 RoleMixin||||||||||||||
 PhaseMixin||||||||||||||
+
+#### Relationships
+- (m)aterial
+- me(d)iation
+- c(h)aracterization
+- com(p)arative
+- his(t)orical
+- e(x)ternalDependence
+- deri(v)ation
+- (c)omponentOf
+- sub(q)uantityOf
+- mem(b)erOf
+- (s)ubcollectionOf

@@ -1,4 +1,44 @@
-## 1.0
+
+## OntoUML 2.0
+
+### Endurant Relations
+
+↓ to →|Kind|Quantity|Collective|Relator|Mode|Quality|SubKind|Role|Phase|Category|Mixin|RoleMixin|PhaseMixin|HistoricalRole|HistoricalRoleMixin|Event|Type|Datatype|Enumeration
+:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+Kind||||||||||||||||||||
+Quantity||||||||||||||||||||
+Collective||||||||||||||||||||
+Relator||||||||||||||||||||
+Mode||||||||||||||||||||
+Quality||||||||||||||||||||
+SubKind||||||||||||||||||||
+Role||||||||||||||||||||
+Phase||||||||||||||||||||
+Category||||||||||||||||||||
+Mixin||||||||||||||||||||
+RoleMixin||||||||||||||||||||
+PhaseMixin||||||||||||||||||||
+HistoricalRole||||||||||||||||||||
+HistoricalRoleMixin||||||||||||||||||||
+Event||||||||||||||||||||
+Type||||||||||||||||||||
+Datatype||||||||||||||||||||
+Enumeration||||||||||||||||||||
+
+#### Relationships
+- (m)aterial
+- me(d)iation
+- c(h)aracterization
+- com(p)arative
+- his(t)orical
+- e(x)ternalDependence
+- deri(v)ation
+- (c)omponentOf
+- sub(q)uantityOf
+- mem(b)erOf
+- (s)ubcollectionOf
+
+## OntoUML 1.0
 
 ↓ to →|Kind|Quantity|Collective|SubKind|Role|Phase|Category|Mixin|RoleMixin|Relator|Mode|Quality|
 :--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
@@ -22,36 +62,5 @@ Quality|fhm|fhm|fhm|fhm|fhm|fhm|fhm|fhm|fhm|dfhm|fhm|fhm
 - sub(q)uantityOf
 - (f)ormal
 - c(h)aracterization
-- mem(b)erOf
-- (s)ubcollectionOf
-
-## 2.0
-
-↓ to →|Kind|QuantityKind|CollectiveKind|RelatorKind|ModeKind|QualityKind|SubKind|Role|Phase|Category|Mixin|RoleMixin|PhaseMixin|
-:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-Kind||||||||||||||
-QuantityKind||||||||||||||
-CollectiveKind||||||||||||||
-RelatorKind||||||||||||||
-ModeKind||||||||||||||
-QualityKind||||||||||||||
-SubKind||||||||||||||
-Role||||||||||||||
-Phase||||||||||||||
-Category||||||||||||||
-Mixin||||||||||||||
-RoleMixin||||||||||||||
-PhaseMixin||||||||||||||
-
-#### Relationships
-- (m)aterial
-- me(d)iation
-- c(h)aracterization
-- com(p)arative
-- his(t)orical
-- e(x)ternalDependence
-- deri(v)ation
-- (c)omponentOf
-- sub(q)uantityOf
 - mem(b)erOf
 - (s)ubcollectionOf

@@ -1,20 +1,26 @@
 ## OntoUML 2.0
 
-|↓ to →|Kind|Quantity|Collective|SubKind|Role|Phase|Category|Mixin|RoleMixin|PhaseMixin|Relator|Mode|Quality|
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-|**Kind**| | | | | | |✅|✅| | | | | |
-|**Quantity**| | | | | | |✅|✅| | | | | |
-|**Collective**| | | | | | |✅|✅| | | | | |
-|**SubKind**|✅|✅|✅|✅| | |✅|✅| | |✅|✅|✅|
-|**Role**|✅|✅|✅|✅|✅|✅| |✅|✅|✅|✅|✅|✅|
-|**Phase**|✅|✅|✅|✅| |✅| |✅| |✅|✅|✅|✅|
-|**Category**| | | | | | |✅|✅| | | | |
-|**Mixin**| | | | | | |✅|✅| | | | | |
-|**RoleMixin**| | | | | | |✅|✅|✅|✅| | | |
-|**PhaseMixin**| | | | | | |✅|✅| |✅| | | |
-|**Relator**| | | | | | |✅|✅| | | | | |
-|**Mode**| | | | | | |✅|✅| | | | | |
-|**Quality**| | | | | | |✅|✅| | | | | |
+↓ to →|Kind|Quantity|Collective|Relator|Mode|Quality|SubKind|Role|Phase|Category|Mixin|RoleMixin|PhaseMixin|HistoricalRole|HistoricalRoleMixin|Event|Type|Datatype|Enumeration
+:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+Kind||||||||||✅|✅|||||||||
+Quantity||||||||||✅|✅|||||||||
+Collective||||||||||✅|✅|||||||||
+Relator||||||||||✅|✅|||||||||
+Mode||||||||||✅|✅|||||||||
+Quality||||||||||✅|✅|||||||||
+SubKind|✅|✅|✅|✅|✅|✅|✅|||✅|✅|||||||||
+Role|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅|✅||✅|||
+Phase|✅|✅|✅|✅|✅|✅|✅||✅|✅|✅||✅||||✅|||
+Category||||||||||✅|✅|||||||||
+Mixin||||||||||✅|✅|||||||||
+RoleMixin||||||||||✅|✅|✅|✅||✅|||||
+PhaseMixin||||||||||✅|✅||✅|||||||
+HistoricalRole|✅|✅|✅|✅|✅|✅|✅|||✅|✅|||✅|✅||✅|||
+HistoricalRoleMixin||||||||||✅|✅||||✅|||||
+Event||||||||||||||||✅||||
+Type|||||||||||||||||✅|||
+Datatype||||||||||||||||||✅||
+Enumeration|||||||||||||||||||✅|
 
 ## OntoUML 1.0
 
